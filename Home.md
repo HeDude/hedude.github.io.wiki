@@ -8,10 +8,10 @@ HeDude interacts with users via four main tools:
 
 1. **Freell** _(FREE Learning Language) Engine_; This is the core component that describes the concept of free learning. Freell, short for "FREE Learning Language," is a new language developed specifically for this purpose. It serves as the backbone for all interactions between HeDude and the user.
 
-2. **LEGA ** _(LEarn GAme)_; This tool employs educational games to facilitate learning. Through LEGA, learners can explore the landscape of free learning in a fun and engaging manner. This game-based approach enables learners to develop expertise while enjoying a sense of safety and freedom in a natural way (playing).
+2. **LEGA** _(LEarn GAme)_; This tool employs educational games to facilitate learning. Through LEGA, learners can explore the landscape of free learning in a fun and engaging manner. This game-based approach enables learners to develop expertise while enjoying a sense of safety and freedom in a natural way (playing).
 
 3. **EDAR** _(Education Architect)_: Designed for education architects, EDAR is a tool that helps in designing free learning experiences for others. It allows these architects to create structured yet flexible learning environments that can be personalized according to individual needs.
 
-4. **EDDA" _(Educator Dashboard)_: This dashboard is specifically designed for teachers who aim to give their students the freedom to learn without feeling like they're losing control. The Educator Dashboard offers real-time insights into each student's learning process, making it easier for teachers to offer personalized guidance while maintaining their responsibilities to educational institutions and society at large.
+4. **EDDA** _(Educator Dashboard)_: This dashboard is specifically designed for teachers who aim to give their students the freedom to learn without feeling like they're losing control. The Educator Dashboard offers real-time insights into each student's learning process, making it easier for teachers to offer personalized guidance while maintaining their responsibilities to educational institutions and society at large.
 
 HeDude is more than just an AI; it's a reliable coach committed to helping you find your unique path in the realm of free learning. Whether you're a learner, an educator, or an educational architect, HeDude provides the tools and expertise to make free learning a fulfilling and constructive experience.
