@@ -1,5 +1,7 @@
 HeDude stands for Hosting EDUcation DEsign and is an AI Coach for Free Learning. 
 
+<img src="https://github.com/HeDude/hedude.github.io/blob/main/image/HeDude%20Architecture.png" width="600">
+
 HeDude is an AI-powered platform that aims to assist individuals in embracing the concept of free learning. While freedom may seem straightforward, human experience — enriched by spirituality, philosophy, and science — reveals that we often feel trapped by societal norms and our own egos. HeDude serves as a reliable coach, helping you explore your own identity and tailor your learning journey accordingly.
 
 Freedom can be a double-edged sword. On one hand, it offers limitless possibilities; on the other, it can lead to anarchy and interpersonal conflicts. The saying goes, "One person's freedom is another's tyranny." Hence, applying freedom in learning is a skill most of us have yet to master. This is where HeDude steps in, offering expert guidance to help you navigate the intricacies of free learning.
